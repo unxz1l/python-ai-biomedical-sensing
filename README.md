@@ -1,8 +1,10 @@
-# FM636A AI Python Maker Kit — VS Code / Cursor Edition
+# Python × AI Biomedical Sensing — VS Code / Cursor Edition
 
 Ditch Thonny. Develop ESP32 MicroPython projects with **VS Code**, **Cursor**, or any editor you like.
 
-This repo documents my journey through the [FM636A AI Python Maker Kit](https://hackmd.io/@flagmaker/S11TMSPHj), with original lab code, my own extensions, and notes on what I learned along the way.
+This repo documents my journey through the **FLAG'S 創客·自造者工作坊 — Python×AI 生醫感測健康大應用** maker kit (FM636A, by 施威銘研究室), with original lab code, my own extensions, and notes on what I learned along the way.
+
+> Book: FLAG'S Python×AI 生醫感測健康大應用 · ISBN: 4712946750937 · [Official support page](https://hackmd.io/@flagmaker/S11TMSPHj)
 
 ## Hardware
 
